@@ -1,0 +1,9 @@
+# Fichier de configuration sensible - ne jamais committer
+config.php
+
+# Logs PHP/Apache
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
